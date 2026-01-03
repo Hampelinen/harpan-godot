@@ -1,0 +1,14 @@
+# Godot
+.import/
+.export/
+.godot/
+
+# Build / export output
+*.exe
+*.apk
+*.pck
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

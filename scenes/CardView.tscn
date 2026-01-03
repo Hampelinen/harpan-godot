@@ -1,0 +1,78 @@
+[gd_scene load_steps=2 format=3 uid="uid://6d2kque6swwq"]
+
+[ext_resource type="Script" uid="uid://0g5reaer1qym" path="res://scripts/CardView.gd" id="1_8lhvk"]
+
+[node name="CardView" type="Control"]
+custom_minimum_size = Vector2(96, 128)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1056.0
+offset_bottom = -520.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8lhvk")
+
+[node name="InnerFrame" type="Control" parent="."]
+custom_minimum_size = Vector2(96, 128)
+layout_mode = 1
+anchors_preset = 0
+offset_right = 96.0
+offset_bottom = 128.0
+
+[node name="Border" type="ColorRect" parent="InnerFrame"]
+custom_minimum_size = Vector2(96, 128)
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 128.0
+color = Color(0.2, 0.2, 0.2, 1)
+
+[node name="Fill" type="ColorRect" parent="InnerFrame"]
+custom_minimum_size = Vector2(94, 126)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.0
+offset_top = -63.0
+offset_right = 47.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.641934, 0.641934, 0.641934, 1)
+
+[node name="cardTxt" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 126)
+layout_mode = 0
+offset_right = 22.0
+offset_bottom = 126.0
+theme_override_constants/line_spacing = -6
+text = "1
+H"
+horizontal_alignment = 1
+
+[node name="cardTxtCenter" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 126)
+layout_mode = 0
+offset_right = 96.0
+offset_bottom = 126.0
+theme_override_font_sizes/font_size = 42
+text = "♤"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="cardTxtBottom" type="Label" parent="."]
+custom_minimum_size = Vector2(10, 126)
+layout_mode = 0
+offset_left = 96.0
+offset_top = 127.0
+offset_right = 118.0
+offset_bottom = 253.0
+rotation = 3.14159
+theme_override_constants/line_spacing = -6
+text = "1
+H"
+horizontal_alignment = 1

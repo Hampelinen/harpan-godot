@@ -1,0 +1,69 @@
+[gd_scene load_steps=5 format=3 uid="uid://fk2crkgpmnwp"]
+
+[ext_resource type="Script" uid="uid://bauato32ux20i" path="res://scripts/Menu.gd" id="1_qeo0k"]
+[ext_resource type="AudioStream" uid="uid://dsrc45ax2v2rc" path="res://assets/sound/click-buttons-ui-menu-sounds-effects-button-7-203601.mp3" id="2_sbpvo"]
+[ext_resource type="AudioStream" uid="uid://cf6osqj4qey8y" path="res://assets/sound/click-buttons-ui-menu-sounds-effects-button-2-203594.mp3" id="3_he5i2"]
+[ext_resource type="AudioStream" uid="uid://bpo6mof2axsd8" path="res://assets/sound/level-win-6416.mp3" id="3_srceh"]
+
+[node name="Solitarie" type="Node3D"]
+script = ExtResource("1_qeo0k")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="WinControlWindow" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WinLabel" type="Label" parent="CanvasLayer/WinControlWindow"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -122.0
+offset_top = -36.0
+offset_right = 122.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.901961, 0.901961, 0.901961, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 52
+text = "YOU WIN!"
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+z_index = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="btnNewDeal" type="Button" parent="CanvasLayer/Control"]
+z_index = 1
+layout_mode = 0
+offset_left = 12.0
+offset_right = 94.0
+offset_bottom = 31.0
+text = "New Deal"
+
+[node name="AutoPlaySound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_sbpvo")
+
+[node name="WinPlaySound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_srceh")
+
+[node name="UIClickSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_he5i2")
+
+[connection signal="pressed" from="CanvasLayer/Control/btnNewDeal" to="." method="_on_btn_new_deal_pressed"]
